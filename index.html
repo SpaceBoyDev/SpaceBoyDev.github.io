@@ -3,81 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name — Portfolio</title>
-  <meta name="description" content="Portfolio, CV and contact of Your Name">
+  <title>Darío Martínez López — Portfolio</title>
+  <meta name="description" content="Portfolio, CV and contact of Darío Martínez López, junior software and game developer.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top">Your Name</a>
-    <nav>
-      <a href="#projects">Projects</a>
-      <a href="#cv">CV</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<a class="skip-link" href="#content">Skip to content</a>
+<div id="page">
+  <div id="starfield" aria-hidden="true"></div>
+
+  <header id="header">
+    <div>
+      <h1 data-name>Darío Martínez López</h1>
+      <p class="tagline" data-i="tagline">Junior Game Programmer</p>
+    </div>
+    <div class="header-actions">
+      <a class="btn btn-cv" href="cv.html" data-i="nav_cv">Curriculum</a>
+      <button id="lang-btn" class="btn" type="button">Español</button>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <h1>Hi, I'm Your Name.</h1>
-      <p>One or two sentences about what you do and what you're looking for.</p>
-    </section>
+  <nav id="site-nav" aria-label="Portfolio sections">
+    <ul class="menu">
+      <li><a href="#about" data-i="nav_about">About me</a></li>
+      <li><a href="#featured" data-i="nav_featured">Selected work</a></li>
+      <li><a href="#games" data-i="nav_games">Videogames</a></li>
+      <li><a href="#cursus" data-i="nav_cursus">42 Cursus</a></li>
+      <li><a href="#contact" data-i="nav_contact">Contact</a></li>
+    </ul>
+  </nav>
 
-    <!-- Featured projects come FIRST -->
-    <section id="projects">
-      <h2>Featured projects</h2>
-      <div id="project-grid" class="grid"></div>
-    </section>
-
-    <section id="cv">
-      <h2>Curriculum</h2>
-
-      <h3>Experience</h3>
-      <div class="entry">
-        <div class="when">2023 – Present</div>
-        <div><strong>Job title</strong> · Company
-          <p>What you did and achieved. Keep it short and concrete.</p></div>
-      </div>
-      <div class="entry">
-        <div class="when">2020 – 2023</div>
-        <div><strong>Job title</strong> · Company
-          <p>What you did and achieved.</p></div>
+  <div id="layout">
+    <aside id="sidebar">
+      <div class="box photo-box" id="photo-box">
+        <img src="assets/photo.jpg" alt="" onerror="document.getElementById('photo-box').hidden=true">
       </div>
 
-      <h3>Education</h3>
-      <div class="entry">
-        <div class="when">2016 – 2020</div>
-        <div><strong>Degree</strong> · University</div>
+      <div id="facts-box" class="box">
+        <h2 data-i="side_profile">Profile</h2>
+        <dl class="facts">
+          <dt data-i="facts_location">Location</dt><dd id="fact-location"></dd>
+          <dt data-i="facts_studying">Studying</dt><dd>42 Madrid Fundación Telefónica</dd>
+          <dt data-i="facts_langs">Languages</dt><dd data-i="lang_list">Spanish, English</dd>
+        </dl>
+        <div id="sidebar-contact" class="sidebar-contact"></div>
       </div>
+    </aside>
 
-      <h3>Skills</h3>
-      <ul class="tags">
-        <li>Skill one</li><li>Skill two</li><li>Skill three</li><li>Skill four</li>
-      </ul>
+    <main id="content">
+      <section id="about" class="box">
+        <h2 data-i="about_h">About me</h2>
+        <div class="inner">
+          <p data-i="about_p1"></p>
+          <p data-i="about_p2"></p>
+        </div>
+      </section>
 
-      <p><a class="button" href="assets/cv.pdf" download>Download CV (PDF)</a></p>
-    </section>
+      <section id="featured" class="box" hidden>
+        <h2 data-i="featured_h">Featured projects</h2>
+        <div class="inner"><div id="featured-grid" class="cards featured-grid"></div></div>
+      </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <ul class="contact">
-        <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/your-profile">your-profile</a></li>
-        <li>GitHub: <a href="https://github.com/SpaceBoyDev">SpaceBoyDev</a></li>
-        <li>Location: Madrid, Spain</li>
-      </ul>
-    </section>
-  </main>
+      <section id="games" class="box">
+        <h2 data-i="games_h">Videogames</h2>
+        <div class="inner">
+          <p data-ih="games_lead_html"></p>
+          <div id="games-grid" class="cards"></div>
+        </div>
+      </section>
 
-  <footer>© <span id="year"></span> Your Name</footer>
+      <section id="cursus" class="box">
+        <h2 data-i="cursus_h">42 Cursus</h2>
+        <div class="inner">
+          <p data-ih="cursus_lead_html"></p>
+          <div id="cursus-grid" class="cards"></div>
+        </div>
+      </section>
 
-  <!-- Project lightbox -->
-  <dialog id="modal">
-    <button id="modal-close" aria-label="Close">×</button>
-    <div id="modal-body"></div>
-  </dialog>
+      <section id="contact" class="box">
+        <h2 data-i="contact_h">Let's talk</h2>
+        <div class="inner contact-cta">
+          <p data-i="contact_cta_p">Interested in working together? I am always happy to talk about games, tools and new opportunities.</p>
+          <a class="btn btn-primary" href="mailto:dario.mart.lop.03@gmail.com" data-i="contact_cta_action">Send me an email</a>
+        </div>
+      </section>
+    </main>
+  </div>
 
-  <script src="projects.js"></script>
-  <script src="main.js"></script>
+  <footer id="footer">
+    © <span id="year"></span> <span data-name></span> · <span data-i="footer"></span>
+  </footer>
+</div>
+
+<dialog id="modal">
+  <div class="titlebar"><span id="modal-title"></span><button id="modal-close" class="x" type="button" aria-label="Close">×</button></div>
+  <div id="modal-body" class="win-body"></div>
+</dialog>
+
+<script src="content.js?v=3"></script>
+<script src="projects.js?v=3"></script>
+<script src="main.js?v=3"></script>
 </body>
 </html>
