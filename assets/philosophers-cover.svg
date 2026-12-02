@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Diagram of the dining philosophers: five threads around a table sharing five mutex-protected forks">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4feff"/>
+      <stop offset="1" stop-color="#d8f6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#87CEEB" stroke-opacity=".22"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#12344d" flood-opacity=".18"/>
+    </filter>
+    <g id="fork">
+      <path d="M0 24V-2" stroke="#2271b3" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-10 -20V-10M0 -20V-10M10 -20V-10" stroke="#2271b3" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-10 -10H10" stroke="#2271b3" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+
+  <rect x="60" y="54" width="150" height="30" rx="4" fill="#e7fbff" stroke="#87CEEB"/>
+  <text x="76" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#2271b3">42 CURSUS</text>
+
+  <text x="58" y="152" font-family="'JetBrains Mono', Consolas, monospace" font-size="54" font-weight="700" fill="#12344d">philosophers</text>
+  <text x="62" y="188" font-family="'JetBrains Mono', Consolas, monospace" font-size="17" fill="#2f5c73">dining philosophers · POSIX threads · C</text>
+
+  <rect x="940" y="54" width="200" height="30" rx="4" fill="#fff" stroke="#87CEEB"/>
+  <text x="958" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#2271b3">THREADS + MUTEXES</text>
+
+  <circle cx="640" cy="430" r="265" fill="none" stroke="#87CEEB" stroke-width="2" stroke-dasharray="5 9" opacity=".8"/>
+
+  <!-- table -->
+  <circle cx="640" cy="430" r="140" fill="#b2ffff" stroke="#87CEEB" stroke-width="3" filter="url(#soft)"/>
+  <circle cx="640" cy="430" r="112" fill="none" stroke="#51d1f6" stroke-width="2" stroke-dasharray="4 7"/>
+  <text x="640" y="414" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#12344d">DINING TABLE</text>
+  <text x="640" y="440" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" fill="#2f5c73">5 shared forks</text>
+  <text x="640" y="462" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#2271b3">1 mutex per fork</text>
+
+  <!-- forks -->
+  <g filter="url(#soft)">
+    <g transform="translate(755 272) rotate(-144)">
+      <circle r="34" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+      <use href="#fork"/>
+    </g>
+    <g transform="translate(825 490) rotate(-72)">
+      <circle r="34" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+      <use href="#fork"/>
+    </g>
+    <g transform="translate(640 625) rotate(0)">
+      <circle r="34" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+      <use href="#fork"/>
+    </g>
+    <g transform="translate(455 490) rotate(72)">
+      <circle r="34" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+      <use href="#fork"/>
+    </g>
+    <g transform="translate(525 272) rotate(144)">
+      <circle r="34" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+      <use href="#fork"/>
+    </g>
+  </g>
+
+  <!-- philosophers -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" text-anchor="middle" filter="url(#soft)">
+    <g transform="translate(640 165)">
+      <circle r="46" fill="#fff" stroke="#87CEEB" stroke-width="3"/>
+      <circle r="37" fill="#2271b3"/>
+      <text y="7" font-size="20" font-weight="700" fill="#fff">P1</text>
+    </g>
+    <g transform="translate(892 348)">
+      <circle r="46" fill="#fff" stroke="#87CEEB" stroke-width="3"/>
+      <circle r="37" fill="#2271b3"/>
+      <text y="7" font-size="20" font-weight="700" fill="#fff">P2</text>
+    </g>
+    <g transform="translate(796 644)">
+      <circle r="46" fill="#fff" stroke="#87CEEB" stroke-width="3"/>
+      <circle r="37" fill="#2271b3"/>
+      <text y="7" font-size="20" font-weight="700" fill="#fff">P3</text>
+    </g>
+    <g transform="translate(484 644)">
+      <circle r="46" fill="#fff" stroke="#87CEEB" stroke-width="3"/>
+      <circle r="37" fill="#2271b3"/>
+      <text y="7" font-size="20" font-weight="700" fill="#fff">P4</text>
+    </g>
+    <g transform="translate(388 348)">
+      <circle r="46" fill="#fff" stroke="#87CEEB" stroke-width="3"/>
+      <circle r="37" fill="#2271b3"/>
+      <text y="7" font-size="20" font-weight="700" fill="#fff">P5</text>
+    </g>
+  </g>
+
+  <!-- legend -->
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <rect x="60" y="520" width="272" height="162" rx="6" fill="#fff" stroke="#87CEEB"/>
+    <text x="78" y="548" font-size="12" font-weight="700" letter-spacing="2" fill="#2271b3">PRIMITIVES</text>
+    <circle cx="88" cy="576" r="6" fill="#2271b3"/>
+    <text x="104" y="581" font-size="12" fill="#12344d">pthread_create · thread</text>
+    <circle cx="88" cy="606" r="6" fill="#51d1f6"/>
+    <text x="104" y="611" font-size="12" fill="#12344d">pthread_mutex_lock · fork</text>
+    <circle cx="88" cy="636" r="6" fill="#FFB2B2"/>
+    <text x="104" y="641" font-size="12" fill="#12344d">monitor · death detection</text>
+    <circle cx="88" cy="666" r="6" fill="#80FF80"/>
+    <text x="104" y="671" font-size="12" fill="#12344d">gettimeofday · precision</text>
+  </g>
+
+  <!-- stats -->
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <rect x="900" y="540" width="240" height="142" rx="6" fill="#12344d"/>
+    <text x="920" y="568" font-size="12" font-weight="700" letter-spacing="2" fill="#51d1f6">SIMULATION</text>
+    <text x="920" y="596" font-size="13" fill="#e7fbff">5 philosophers</text>
+    <text x="920" y="620" font-size="13" fill="#e7fbff">5 forks · 5 mutexes</text>
+    <text x="920" y="644" font-size="13" fill="#e7fbff">1 monitor thread</text>
+    <text x="920" y="668" font-size="13" font-weight="700" fill="#80FF80">0 deadlocks</text>
+  </g>
+</svg>

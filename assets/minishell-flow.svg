@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="minishell pipeline: Readline input, lexer, parser and executor with pipes, redirections, heredocs, built-ins and signals">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4feff"/>
+      <stop offset="1" stop-color="#d8f6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#87CEEB" stroke-opacity=".22"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#12344d" flood-opacity=".18"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#2271b3"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+
+  <rect x="60" y="54" width="150" height="30" rx="4" fill="#e7fbff" stroke="#87CEEB"/>
+  <text x="76" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#2271b3">42 CURSUS</text>
+
+  <text x="58" y="152" font-family="'JetBrains Mono', Consolas, monospace" font-size="54" font-weight="700" fill="#12344d">minishell</text>
+  <text x="62" y="188" font-family="'JetBrains Mono', Consolas, monospace" font-size="17" fill="#2f5c73">Unix shell · C · GNU Readline</text>
+
+  <rect x="900" y="54" width="240" height="30" rx="4" fill="#fff" stroke="#87CEEB"/>
+  <text x="918" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#2271b3">LEXER → PARSER → EXEC</text>
+
+  <!-- pipeline boxes -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" filter="url(#soft)">
+    <rect x="60" y="300" width="240" height="160" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+    <rect x="326" y="300" width="240" height="160" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+    <rect x="592" y="300" width="240" height="160" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+    <rect x="858" y="300" width="240" height="160" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+  </g>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="80" y="330" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">01 · INPUT</text>
+    <text x="80" y="368" font-size="22" font-weight="700" fill="#2271b3">Readline</text>
+    <text x="80" y="396" font-size="12" fill="#12344d">interactive prompt</text>
+    <text x="80" y="416" font-size="12" fill="#12344d">non-interactive stdin</text>
+    <rect x="80" y="430" width="112" height="20" rx="3" fill="#e7fbff" stroke="#87CEEB"/>
+    <text x="90" y="444" font-size="10" font-weight="700" fill="#2271b3">GNU Readline</text>
+
+    <text x="346" y="330" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">02 · LEXER</text>
+    <text x="346" y="368" font-size="22" font-weight="700" fill="#2271b3">Tokens</text>
+    <text x="346" y="396" font-size="12" fill="#12344d">quotes · $VAR · $?</text>
+    <text x="346" y="416" font-size="12" fill="#12344d">operators | &lt; &gt; &lt;&lt;</text>
+    <rect x="346" y="430" width="132" height="20" rx="3" fill="#e7fbff" stroke="#87CEEB"/>
+    <text x="356" y="444" font-size="10" font-weight="700" fill="#2271b3">token list</text>
+
+    <text x="612" y="330" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">03 · PARSER</text>
+    <text x="612" y="368" font-size="22" font-weight="700" fill="#2271b3">Commands</text>
+    <text x="612" y="396" font-size="12" fill="#12344d">pipelines</text>
+    <text x="612" y="416" font-size="12" fill="#12344d">redirections + heredoc</text>
+    <rect x="612" y="430" width="132" height="20" rx="3" fill="#e7fbff" stroke="#87CEEB"/>
+    <text x="622" y="444" font-size="10" font-weight="700" fill="#2271b3">command list</text>
+
+    <text x="878" y="330" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">04 · EXECUTOR</text>
+    <text x="878" y="368" font-size="22" font-weight="700" fill="#2271b3">Processes</text>
+    <text x="878" y="396" font-size="12" fill="#12344d">fork + execve</text>
+    <text x="878" y="416" font-size="12" fill="#12344d">built-ins in parent</text>
+    <rect x="878" y="430" width="112" height="20" rx="3" fill="#12344d"/>
+    <text x="888" y="444" font-size="10" font-weight="700" fill="#80FF80">waitpid · dup2</text>
+  </g>
+
+  <g stroke="#2271b3" stroke-width="2">
+    <line x1="301" y1="380" x2="320" y2="380" marker-end="url(#arrow)"/>
+    <line x1="567" y1="380" x2="586" y2="380" marker-end="url(#arrow)"/>
+    <line x1="833" y1="380" x2="852" y2="380" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="60" y="505" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#2271b3">SHELL FEATURES</text>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <rect x="60" y="522" width="170" height="48" rx="5" fill="#fff" stroke="#87CEEB"/>
+    <text x="145" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#12344d">pipes |</text>
+
+    <rect x="242" y="522" width="170" height="48" rx="5" fill="#fff" stroke="#87CEEB"/>
+    <text x="327" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#12344d">redirections</text>
+
+    <rect x="424" y="522" width="170" height="48" rx="5" fill="#fff" stroke="#87CEEB"/>
+    <text x="509" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#12344d">heredocs &lt;&lt;</text>
+
+    <rect x="606" y="522" width="170" height="48" rx="5" fill="#fff" stroke="#87CEEB"/>
+    <text x="691" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#12344d">built-ins</text>
+
+    <rect x="788" y="522" width="170" height="48" rx="5" fill="#fff" stroke="#87CEEB"/>
+    <text x="873" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#12344d">signals</text>
+
+    <rect x="970" y="522" width="170" height="48" rx="5" fill="#fff" stroke="#87CEEB"/>
+    <text x="1055" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#12344d">$? status</text>
+  </g>
+
+  <rect x="60" y="610" width="1080" height="76" rx="6" fill="#12344d"/>
+  <text x="80" y="638" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#51d1f6">BUILT-INS</text>
+  <text x="80" y="666" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" fill="#e7fbff">echo · cd · pwd · export · unset · env · exit</text>
+  <text x="60" y="720" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#2f5c73">Reusable libft with ft_printf and get_next_line</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Inception architecture: an HTTPS browser connecting to NGINX, WordPress PHP-FPM and MariaDB containers on a private bridge network, with persistent volumes and Docker secrets">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4feff"/>
+      <stop offset="1" stop-color="#d8f6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#87CEEB" stroke-opacity=".22"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#12344d" flood-opacity=".18"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#2271b3"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#51d1f6"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+
+  <rect x="60" y="54" width="150" height="30" rx="4" fill="#e7fbff" stroke="#87CEEB"/>
+  <text x="76" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#2271b3">42 CURSUS</text>
+
+  <text x="58" y="152" font-family="'JetBrains Mono', Consolas, monospace" font-size="54" font-weight="700" fill="#12344d">Inception</text>
+  <text x="62" y="188" font-family="'JetBrains Mono', Consolas, monospace" font-size="17" fill="#2f5c73">Docker Compose · NGINX · WordPress · MariaDB</text>
+
+  <rect x="930" y="54" width="210" height="30" rx="4" fill="#fff" stroke="#87CEEB"/>
+  <text x="948" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#2271b3">SYSTEM ADMINISTRATION</text>
+
+  <!-- browser -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" filter="url(#soft)">
+    <rect x="60" y="300" width="200" height="120" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+    <path d="M60 306a6 6 0 0 1 6-6h188a6 6 0 0 1 6 6v24H60z" fill="#1d5262"/>
+  </g>
+  <circle cx="78" cy="315" r="4" fill="#FFB2B2"/>
+  <circle cx="92" cy="315" r="4" fill="#FFE680"/>
+  <circle cx="106" cy="315" r="4" fill="#80FF80"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <rect x="74" y="346" width="172" height="30" rx="4" fill="#e7fbff" stroke="#87CEEB"/>
+    <path d="M86 361v-5a5 5 0 0 1 10 0v5" fill="none" stroke="#2271b3" stroke-width="2"/>
+    <rect x="84" y="360" width="14" height="10" rx="2" fill="#2271b3"/>
+    <text x="106" y="367" font-size="11" font-weight="700" fill="#12344d">darmarti.42.fr</text>
+    <text x="74" y="398" font-size="11" fill="#2f5c73">HTTPS · port 443</text>
+    <text x="74" y="414" font-size="10" fill="#2f5c73">self-signed certificate</text>
+  </g>
+  <line x1="265" y1="360" x2="338" y2="360" stroke="#2271b3" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- network -->
+  <rect x="315" y="235" width="825" height="330" rx="10" fill="#e7fbff" fill-opacity=".55" stroke="#87CEEB" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="337" y="263" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#2271b3">DOCKER BRIDGE NETWORK · PRIVATE</text>
+
+  <!-- nginx -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" filter="url(#soft)">
+    <rect x="345" y="285" width="225" height="210" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="365" y="315" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">SERVICE 01</text>
+    <text x="365" y="350" font-size="23" font-weight="700" fill="#2271b3">NGINX</text>
+    <text x="365" y="376" font-size="12" fill="#12344d">HTTPS entrypoint</text>
+    <text x="365" y="396" font-size="12" fill="#12344d">reverse proxy</text>
+    <rect x="365" y="414" width="92" height="26" rx="4" fill="#12344d"/>
+    <text x="377" y="432" font-size="12" font-weight="700" fill="#80FF80">443:443</text>
+    <text x="365" y="472" font-size="11" fill="#2f5c73">nginx:42</text>
+  </g>
+
+  <!-- wordpress -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" filter="url(#soft)">
+    <rect x="630" y="285" width="225" height="210" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="650" y="315" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">SERVICE 02</text>
+    <text x="650" y="350" font-size="19" font-weight="700" fill="#2271b3">WORDPRESS</text>
+    <text x="650" y="376" font-size="12" fill="#12344d">PHP-FPM application</text>
+    <text x="650" y="396" font-size="12" fill="#12344d">WordPress site</text>
+    <rect x="650" y="414" width="76" height="26" rx="4" fill="#12344d"/>
+    <text x="662" y="432" font-size="12" font-weight="700" fill="#80FF80">9000</text>
+    <text x="650" y="472" font-size="11" fill="#2f5c73">wordpress:42</text>
+  </g>
+
+  <!-- mariadb -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" filter="url(#soft)">
+    <rect x="915" y="285" width="195" height="210" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="935" y="315" font-size="10" font-weight="700" letter-spacing="2" fill="#2f5c73">SERVICE 03</text>
+    <text x="935" y="350" font-size="20" font-weight="700" fill="#2271b3">MARIADB</text>
+    <text x="935" y="376" font-size="12" fill="#12344d">database server</text>
+    <text x="935" y="396" font-size="12" fill="#12344d">WordPress data</text>
+    <rect x="935" y="414" width="66" height="26" rx="4" fill="#12344d"/>
+    <text x="947" y="432" font-size="12" font-weight="700" fill="#80FF80">3306</text>
+    <text x="935" y="472" font-size="11" fill="#2f5c73">mariadb:42</text>
+  </g>
+
+  <!-- service links -->
+  <line x1="573" y1="370" x2="624" y2="370" stroke="#2271b3" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="598" y="360" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#2271b3">9000</text>
+  <line x1="858" y1="370" x2="909" y2="370" stroke="#2271b3" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="884" y="360" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#2271b3">3306</text>
+
+  <!-- volumes -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" filter="url(#soft)">
+    <rect x="630" y="600" width="225" height="82" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+    <rect x="915" y="600" width="195" height="82" rx="6" fill="#fff" stroke="#87CEEB" stroke-width="2"/>
+    <rect x="345" y="600" width="225" height="82" rx="6" fill="#12344d"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="650" y="627" font-size="13" font-weight="700" fill="#2271b3">wordpress_data</text>
+    <text x="650" y="648" font-size="11" fill="#2f5c73">persistent volume</text>
+    <text x="650" y="668" font-size="10" fill="#2f5c73">/home/darmarti/data</text>
+    <text x="935" y="627" font-size="13" font-weight="700" fill="#2271b3">db_data</text>
+    <text x="935" y="648" font-size="11" fill="#2f5c73">persistent volume</text>
+    <text x="935" y="668" font-size="10" fill="#2f5c73">/home/darmarti/data</text>
+
+    <text x="365" y="627" font-size="12" font-weight="700" letter-spacing="2" fill="#51d1f6">DOCKER SECRETS</text>
+    <text x="365" y="650" font-size="11" fill="#e7fbff">db_password · root_password</text>
+    <text x="365" y="668" font-size="11" fill="#e7fbff">wp_admin · wp_user</text>
+  </g>
+  <path d="M742 500V592" fill="none" stroke="#51d1f6" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowCyan)"/>
+  <path d="M1012 500V592" fill="none" stroke="#51d1f6" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowCyan)"/>
+
+  <text x="60" y="720" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#2f5c73">Only NGINX publishes a host port · secrets mounted at /run/secrets</text>
+</svg>

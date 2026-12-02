@@ -26,7 +26,7 @@ const PROJECTS = [
       es: "Ayuda a Bobi a seguir corriendo por un mundo cambiante. Observa, reacciona e interactúa con el entorno en un infinite runner 2D procedural."
     },
     team: "Sristy García Puente, javierpenas, SpaceBoy Dev",
-    tags: ["Game jam", "Team project"],
+    tags: ["2D", "Infinite runner", "Procedural", "Unity", "C#", "Team project"],
     cover: "https://img.itch.zone/aW1hZ2UvNDk3ODI2My8yOTg5ODEwOS5wbmc=/original/U3fNtd.png",
     links: [{ label: { en: "Play on itch.io", es: "Jugar en itch.io" }, url: "https://xsristyx.itch.io/lend-me-a-hand" }],
     media: [
@@ -50,7 +50,7 @@ const PROJECTS = [
       es: "Conduce el primer autobús de gravedad cero y decide qué lugares emblemáticos serán paradas de la nueva Línea 0 de Madrid."
     },
     team: "Karel Paulette Olabuénaga Garzón, SpaceBoy Dev, Jbcser, scandel, daxferab",
-    tags: ["Game jam", "Team project"],
+    tags: ["3D", "Driving", "Unity", "C#", "Team project"],
     cover: "https://img.itch.zone/aW1nLzI1MTc2MDgwLnBuZw==/original/fCr26F.png",
     links: [{ label: { en: "Play on itch.io", es: "Jugar en itch.io" }, url: "https://lerakarel.itch.io/linea0" }],
     media: [
@@ -70,7 +70,7 @@ const PROJECTS = [
       en: "A platformer made in SFML and C++, recreating the original Super Mario Bros. for NES.",
       es: "Un plataformas hecho en SFML y C++ que recrea el Super Mario Bros. original de NES."
     },
-    tags: ["Platformer", "SFML", "C++"],
+    tags: ["2D", "Platformer", "SFML", "C++"],
     cover: "https://img.itch.zone/aW1hZ2UvMjAzNjc0MC8xMTk3OTk1NC5wbmc=/original/ZifFjx.png",
     links: [{ label: { en: "Play on itch.io", es: "Jugar en itch.io" }, url: "https://spaceboydev.itch.io/super-mario-bros-clone-sfml" }],
     media: [
@@ -81,6 +81,34 @@ const PROJECTS = [
     ],
     featured: false
   },
+];
+
+// ---------- Commercial games (professional work) ----------
+const WORK_PROJECTS = [
+  {
+    title: { en: "Domenation", es: "Domenation" },
+    studio: "Blackmouth Games",
+    role: { en: "Videogame Programmer", es: "Programador de videojuegos" },
+    description: {
+      en: "Gameplay and UI programming on this free-to-play multiplayer third-person shooter built in Unreal Engine 5.",
+      es: "Programación de gameplay y UI en este shooter multijugador en tercera persona y free-to-play construido en Unreal Engine 5."
+    },
+    tags: ["Unreal Engine 5", "Gameplay", "UI", "Multiplayer"],
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2360410/header.jpg?t=1747864302",
+    url: "https://store.steampowered.com/app/2360410/"
+  },
+  {
+    title: { en: "Tintin Reporter: Cigars of the Pharaoh", es: "Tintín Reporter: Los cigarros del faraón" },
+    studio: "Pendulo Studios",
+    role: { en: "Gameplay Programmer (internship)", es: "Programador de gameplay (prácticas)" },
+    description: {
+      en: "Gameplay and Blueprint programming on the narrative adventure: bug fixing, scripting and polish with Unreal Engine 4 and the studio's internal tools.",
+      es: "Programación de gameplay y Blueprints en la aventura narrativa: corrección de bugs, scripting y pulido con Unreal Engine 4 y las herramientas internas del estudio."
+    },
+    tags: ["Unreal Engine 4", "Gameplay", "Scripting", "Blueprints", "Bug fixing"],
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2125090/header.jpg?t=1722245260",
+    url: "https://store.steampowered.com/app/2125090/"
+  }
 ];
 
 const CURSUS_PROJECTS = [
@@ -95,10 +123,34 @@ const CURSUS_PROJECTS = [
       en: "A small Bash-like shell with Readline, quoting, environment expansion, pipelines, heredocs, signals and process management.",
       es: "Un shell similar a Bash con Readline, comillas, expansión de entorno, pipelines, heredocs, señales y gestión de procesos."
     },
-    tags: ["C", "Unix", "Parsing"],
+    tags: ["C", "Unix", "Shell", "Parsing", "Processes"],
     cover: "https://cdn.simpleicons.org/gnubash/3978B8",
     links: [{ label: { en: "View repository", es: "Ver repositorio" }, url: "https://github.com/SpaceBoyDev/minishell" }],
-    media: [],
+    media: [
+      { type: "image", src: "https://cdn.simpleicons.org/gnubash/3978B8", alt: "GNU Bash logo" },
+      { type: "image", src: "assets/minishell-flow.svg?v=40", alt: "minishell pipeline: Readline, lexer, parser and executor" },
+      { type: "image", src: "assets/minishell-terminal.svg?v=40", alt: "Terminal session showing pipes, redirections, heredocs, built-ins and exit status" }
+    ],
+    featured: true
+  },
+  {
+    category: "cursus",
+    title: "philosophers",
+    summary: {
+      en: "The dining philosophers problem solved with threads, mutexes and precise timing.",
+      es: "El problema de los filósofos comensales resuelto con hilos, mutexes y una temporización precisa."
+    },
+    description: {
+      en: "A concurrency project built around the dining philosophers problem: one thread per philosopher, shared forks protected with mutexes, and a monitor that detects a philosopher's death and stops the simulation cleanly.",
+      es: "Un proyecto de concurrencia basado en el problema de los filósofos comensales: un hilo por filósofo, tenedores compartidos protegidos con mutexes y un monitor que detecta la muerte de un filósofo y detiene la simulación de forma limpia."
+    },
+    tags: ["C", "Threads", "Mutexes", "Concurrency"],
+    cover: "assets/philosophers-cover.svg?v=40",
+    links: [{ label: { en: "View repository", es: "Ver repositorio" }, url: "https://github.com/SpaceBoyDev/philosophers" }],
+    media: [
+      { type: "image", src: "assets/philosophers-cover.svg?v=40", alt: "Diagram of the dining philosophers around a table sharing forks" },
+      { type: "image", src: "assets/philosophers-terminal.svg?v=40", alt: "Terminal output of the philosophers simulation and its synchronization primitives" }
+    ],
     featured: false
   },
   {
@@ -112,7 +164,7 @@ const CURSUS_PROJECTS = [
       en: "A ray tracer built with MLX42, rendering spheres, planes, cylinders and bonus primitives with ambient, diffuse and point-light shading.",
       es: "Un ray tracer construido con MLX42 que renderiza esferas, planos, cilindros y primitivas bonus con iluminación ambiental, difusa y puntual."
     },
-    tags: ["C", "Ray tracing", "MLX42"],
+    tags: ["C", "Ray tracing", "3D rendering", "MLX42"],
     cover: "https://raw.githubusercontent.com/SpaceBoyDev/miniRT/main/atom.png",
     links: [{ label: { en: "View repository", es: "Ver repositorio" }, url: "https://github.com/SpaceBoyDev/miniRT" }],
     media: [
@@ -122,7 +174,27 @@ const CURSUS_PROJECTS = [
       { type: "image", src: "https://raw.githubusercontent.com/SpaceBoyDev/miniRT/main/spheres.png", alt: "Spheres scene rendered with miniRT" },
       { type: "image", src: "https://raw.githubusercontent.com/SpaceBoyDev/miniRT/main/minirt.gif", alt: "Animated miniRT demo" }
     ],
-    featured: false
+    featured: true
+  },
+  {
+    category: "cursus",
+    title: "ft_irc",
+    summary: {
+      en: "An IRC server written in C++ with sockets, channels and the IRC protocol.",
+      es: "Un servidor IRC escrito en C++ con sockets, canales y el protocolo IRC."
+    },
+    description: {
+      en: "A multi-client IRC server in C++: non-blocking sockets with poll, connection registration, channels, private messages and operator commands.",
+      es: "Un servidor IRC multicliente en C++: sockets no bloqueantes con poll, registro de conexiones, canales, mensajes privados y comandos de operador."
+    },
+    tags: ["C++", "Sockets", "Networking", "IRC"],
+    cover: "assets/ftirc-cover.svg?v=40",
+    links: [{ label: { en: "View repository", es: "Ver repositorio" }, url: "https://github.com/daxferab/ircserv" }],
+    media: [
+      { type: "image", src: "assets/ftirc-cover.svg?v=40", alt: "Architecture diagram of ft_irc: clients, poll-based server and channels" },
+      { type: "image", src: "assets/ftirc-terminal.svg?v=40", alt: "IRC client session and server log exchanging NICK, JOIN, PRIVMSG and MODE commands" }
+    ],
+    featured: true
   },
   {
     category: "cursus",
@@ -135,11 +207,14 @@ const CURSUS_PROJECTS = [
       en: "A multi-container infrastructure with HTTPS, private networking, persistent volumes and Docker secrets for a WordPress stack.",
       es: "Una infraestructura multicontenedor con HTTPS, red privada, volúmenes persistentes y secretos Docker para una instalación de WordPress."
     },
-    tags: ["Docker", "NGINX", "WordPress"],
-    cover: "https://cdn.simpleicons.org/docker/3978B8",
+    tags: ["Docker", "Docker Compose", "NGINX", "MariaDB", "WordPress"],
+    cover: "assets/docker-old.svg?v=40",
     links: [{ label: { en: "View repository", es: "Ver repositorio" }, url: "https://github.com/SpaceBoyDev/Inception" }],
-    media: [],
-    featured: false
+    media: [
+      { type: "image", src: "assets/docker-old.svg?v=40", alt: "Classic Docker logo" },
+      { type: "image", src: "assets/inception-stack.svg?v=40", alt: "Inception architecture: NGINX, WordPress and MariaDB containers with volumes and secrets" }
+    ],
+    featured: true
   }
 ];
 

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Terminal running the philosophers simulation and a panel describing its thread primitives">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4feff"/>
+      <stop offset="1" stop-color="#d8f6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#87CEEB" stroke-opacity=".22"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#12344d" flood-opacity=".2"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="50" y="54" width="1100" height="642" rx="8" fill="#0c2530"/>
+    <path d="M50 62a8 8 0 0 1 8-8h1084a8 8 0 0 1 8 8v38H50z" fill="#1d5262"/>
+    <circle cx="82" cy="78" r="7" fill="#FFB2B2"/>
+    <circle cx="106" cy="78" r="7" fill="#FFE680"/>
+    <circle cx="130" cy="78" r="7" fill="#80FF80"/>
+    <text x="600" y="84" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" fill="#e7fbff">philo — ./philo 5 800 200 200</text>
+  </g>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="15">
+    <text x="84" y="142" fill="#80FF80">$ make &amp;&amp; ./philo 5 800 200 200</text>
+    <text x="84" y="176" fill="#51d1f6">  0</text><text x="150" y="176" fill="#FFE680">1</text><text x="188" y="176" fill="#e7fbff">has taken a fork</text>
+    <text x="84" y="206" fill="#51d1f6">  0</text><text x="150" y="206" fill="#FFE680">1</text><text x="188" y="206" fill="#e7fbff">has taken a fork</text>
+    <text x="84" y="236" fill="#51d1f6">  0</text><text x="150" y="236" fill="#FFE680">1</text><text x="188" y="236" fill="#80FF80">is eating</text>
+    <text x="84" y="266" fill="#51d1f6">  0</text><text x="150" y="266" fill="#FFE680">3</text><text x="188" y="266" fill="#e7fbff">has taken a fork</text>
+    <text x="84" y="296" fill="#51d1f6">200</text><text x="150" y="296" fill="#FFE680">1</text><text x="188" y="296" fill="#e7fbff">is sleeping</text>
+    <text x="84" y="326" fill="#51d1f6">200</text><text x="150" y="326" fill="#FFE680">1</text><text x="188" y="326" fill="#e7fbff">is thinking</text>
+    <text x="84" y="356" fill="#51d1f6">200</text><text x="150" y="356" fill="#FFE680">2</text><text x="188" y="356" fill="#e7fbff">has taken a fork</text>
+    <text x="84" y="386" fill="#51d1f6">201</text><text x="150" y="386" fill="#FFE680">2</text><text x="188" y="386" fill="#e7fbff">has taken a fork</text>
+    <text x="84" y="416" fill="#51d1f6">201</text><text x="150" y="416" fill="#FFE680">2</text><text x="188" y="416" fill="#80FF80">is eating</text>
+    <text x="84" y="446" fill="#51d1f6">401</text><text x="150" y="446" fill="#FFE680">3</text><text x="188" y="446" fill="#e7fbff">is sleeping</text>
+    <text x="84" y="476" fill="#51d1f6">401</text><text x="150" y="476" fill="#FFE680">4</text><text x="188" y="476" fill="#e7fbff">has taken a fork</text>
+    <text x="84" y="506" fill="#51d1f6">402</text><text x="150" y="506" fill="#FFE680">4</text><text x="188" y="506" fill="#80FF80">is eating</text>
+    <text x="84" y="536" fill="#51d1f6">602</text><text x="150" y="536" fill="#FFE680">5</text><text x="188" y="536" fill="#e7fbff">is thinking</text>
+    <text x="84" y="566" fill="#51d1f6">602</text><text x="150" y="566" fill="#FFE680">1</text><text x="188" y="566" fill="#80FF80">is eating</text>
+    <text x="84" y="616" fill="#80FF80">all philosophers ate 3 times · simulation stopped</text>
+    <rect x="84" y="636" width="12" height="22" fill="#51d1f6"/>
+  </g>
+
+  <line x1="760" y1="130" x2="760" y2="648" stroke="#37658e" stroke-width="1" stroke-dasharray="3 6"/>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <text x="800" y="152" font-size="12" font-weight="700" letter-spacing="2" fill="#51d1f6">UNDER THE HOOD</text>
+
+    <rect x="800" y="172" width="292" height="28" rx="4" fill="#12344d" stroke="#37658e"/>
+    <text x="814" y="191" font-size="12" fill="#e7fbff">pthread_create()</text>
+    <rect x="800" y="208" width="292" height="28" rx="4" fill="#12344d" stroke="#37658e"/>
+    <text x="814" y="227" font-size="12" fill="#e7fbff">pthread_mutex_lock()</text>
+    <rect x="800" y="244" width="292" height="28" rx="4" fill="#12344d" stroke="#37658e"/>
+    <text x="814" y="263" font-size="12" fill="#e7fbff">pthread_mutex_unlock()</text>
+    <rect x="800" y="280" width="292" height="28" rx="4" fill="#12344d" stroke="#37658e"/>
+    <text x="814" y="299" font-size="12" fill="#e7fbff">gettimeofday()</text>
+    <rect x="800" y="316" width="292" height="28" rx="4" fill="#12344d" stroke="#37658e"/>
+    <text x="814" y="335" font-size="12" fill="#e7fbff">pthread_join()</text>
+
+    <text x="800" y="384" font-size="12" font-weight="700" letter-spacing="2" fill="#51d1f6">MONITOR THREAD</text>
+    <rect x="800" y="400" width="292" height="158" rx="6" fill="#12344d" stroke="#37658e"/>
+    <circle cx="822" cy="428" r="5" fill="#80FF80"/>
+    <text x="838" y="433" font-size="12" fill="#e7fbff">checks last meal time</text>
+    <circle cx="822" cy="458" r="5" fill="#FFB2B2"/>
+    <text x="838" y="463" font-size="12" fill="#e7fbff">stops on philosopher death</text>
+    <circle cx="822" cy="488" r="5" fill="#FFE680"/>
+    <text x="838" y="493" font-size="12" fill="#e7fbff">waits for the meal goal</text>
+    <circle cx="822" cy="518" r="5" fill="#51d1f6"/>
+    <text x="838" y="523" font-size="12" fill="#e7fbff">joins every thread</text>
+
+    <rect x="800" y="586" width="136" height="30" rx="4" fill="#0f3a32" stroke="#80FF80"/>
+    <text x="814" y="606" font-size="12" font-weight="700" fill="#80FF80">0 data races</text>
+    <rect x="956" y="586" width="136" height="30" rx="4" fill="#0f3a32" stroke="#80FF80"/>
+    <text x="970" y="606" font-size="12" font-weight="700" fill="#80FF80">0 deadlocks</text>
+  </g>
+</svg>

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Darío Martínez López — Curriculum</title>
-  <meta name="description" content="Curriculum vitae of Darío Martínez López, junior software and game developer.">
-  <link rel="stylesheet" href="style.css">
+  <title>Darío Martínez López — Resume</title>
+  <meta name="description" content="Resume of Darío Martínez López, junior software and game developer.">
+  <link rel="stylesheet" href="style.css?v=40">
 </head>
 <body>
-<a class="skip-link" href="#content">Skip to content</a>
+<a class="skip-link" href="#content" data-i="skip_link">Skip to content</a>
 <div id="page">
   <div id="starfield" aria-hidden="true"></div>
   <header id="header">
@@ -25,7 +25,8 @@
   <nav id="site-nav" aria-label="Portfolio sections">
     <ul class="menu">
       <li><a href="index.html#about" data-i="nav_about">About me</a></li>
-      <li><a href="index.html#featured" data-i="nav_featured">Selected work</a></li>
+      <li><a href="index.html#featured" data-i="nav_featured">Featured projects</a></li>
+      <li><a href="index.html#work-games" data-i="nav_work_games">Shipped Games</a></li>
       <li><a href="index.html#games" data-i="nav_games">Videogames</a></li>
       <li><a href="index.html#cursus" data-i="nav_cursus">42 Cursus</a></li>
       <li><a href="index.html#contact" data-i="nav_contact">Contact</a></li>
@@ -44,13 +45,13 @@
           <dt data-i="facts_studying">Studying</dt><dd>42 Madrid Fundación Telefónica</dd>
           <dt data-i="facts_langs">Languages</dt><dd data-i="lang_list">Spanish, English</dd>
         </dl>
-        <div id="sidebar-contact" class="sidebar-contact"></div>
+        <div id="contact" class="sidebar-contact"></div>
       </div>
     </aside>
 
     <main id="content">
       <section id="cv" class="box">
-        <h2 data-i="cv_h">Curriculum</h2>
+        <h2 data-i="cv_h">Resume</h2>
         <div class="inner">
           <h3 data-i="skills_h">Skills</h3>
           <ul id="skills-list" class="tags"></ul>
@@ -58,15 +59,7 @@
           <div id="exp-list"></div>
           <h3 data-i="edu_h">Education</h3>
           <div id="edu-list"></div>
-          <p><a id="cv-download" class="btn btn-primary" href="./assets/cv.pdf" download="Dario-Martinez-Lopez-CV.pdf" data-i="download_cv">Download CV (PDF)</a></p>
-        </div>
-      </section>
-
-      <section id="contact" class="box">
-        <h2 data-i="contact_h">Let's talk</h2>
-        <div class="inner contact-cta">
-          <p data-i="contact_cta_p">Interested in working together? I am always happy to talk about games, tools and new opportunities.</p>
-          <a class="btn btn-primary" href="mailto:dario.mart.lop.03@gmail.com" data-i="contact_cta_action">Send me an email</a>
+          <p><a id="cv-download" class="btn btn-primary" href="./assets/cv.pdf?v=1" download="Dario-Martinez-Lopez-CV.pdf" data-i="download_cv">Download Resume (PDF)</a></p>
         </div>
       </section>
     </main>
@@ -82,8 +75,13 @@
   <div id="modal-body" class="win-body"></div>
 </dialog>
 
-<script src="content.js?v=3"></script>
-<script src="projects.js?v=3"></script>
-<script src="main.js?v=3"></script>
+<dialog id="lightbox">
+  <button id="lightbox-close" class="x lightbox-close" type="button" data-lightbox-close aria-label="Close">&times;</button>
+  <img id="lightbox-img" alt="">
+</dialog>
+
+<script src="content.js?v=40"></script>
+<script src="projects.js?v=40"></script>
+<script src="main.js?v=40"></script>
 </body>
 </html>

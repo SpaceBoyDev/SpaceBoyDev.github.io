@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Darío Martínez López — Portfolio</title>
-  <meta name="description" content="Portfolio, CV and contact of Darío Martínez López, junior software and game developer.">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Portfolio, resume and contact of Darío Martínez López, junior software and game developer.">
+  <link rel="stylesheet" href="style.css?v=40">
 </head>
 <body>
-<a class="skip-link" href="#content">Skip to content</a>
+<a class="skip-link" href="#content" data-i="skip_link">Skip to content</a>
 <div id="page">
   <div id="starfield" aria-hidden="true"></div>
 
@@ -18,7 +18,7 @@
       <p class="tagline" data-i="tagline">Junior Game Programmer</p>
     </div>
     <div class="header-actions">
-      <a class="btn btn-cv" href="cv.html" data-i="nav_cv">Curriculum</a>
+      <a class="btn btn-cv" href="cv.html" data-i="nav_cv">Resume</a>
       <button id="lang-btn" class="btn" type="button">Español</button>
     </div>
   </header>
@@ -26,7 +26,8 @@
   <nav id="site-nav" aria-label="Portfolio sections">
     <ul class="menu">
       <li><a href="#about" data-i="nav_about">About me</a></li>
-      <li><a href="#featured" data-i="nav_featured">Selected work</a></li>
+      <li><a href="#featured" data-i="nav_featured">Featured projects</a></li>
+      <li><a href="#work-games" data-i="nav_work_games">Shipped Games</a></li>
       <li><a href="#games" data-i="nav_games">Videogames</a></li>
       <li><a href="#cursus" data-i="nav_cursus">42 Cursus</a></li>
       <li><a href="#contact" data-i="nav_contact">Contact</a></li>
@@ -46,7 +47,7 @@
           <dt data-i="facts_studying">Studying</dt><dd>42 Madrid Fundación Telefónica</dd>
           <dt data-i="facts_langs">Languages</dt><dd data-i="lang_list">Spanish, English</dd>
         </dl>
-        <div id="sidebar-contact" class="sidebar-contact"></div>
+        <div id="contact" class="sidebar-contact"></div>
       </div>
     </aside>
 
@@ -64,6 +65,14 @@
         <div class="inner"><div id="featured-grid" class="cards featured-grid"></div></div>
       </section>
 
+      <section id="work-games" class="box">
+        <h2 data-i="work_games_h">Shipped Games</h2>
+        <div class="inner">
+          <p data-ih="work_games_lead_html"></p>
+          <div id="work-games-grid" class="cards work-grid"></div>
+        </div>
+      </section>
+
       <section id="games" class="box">
         <h2 data-i="games_h">Videogames</h2>
         <div class="inner">
@@ -79,14 +88,6 @@
           <div id="cursus-grid" class="cards"></div>
         </div>
       </section>
-
-      <section id="contact" class="box">
-        <h2 data-i="contact_h">Let's talk</h2>
-        <div class="inner contact-cta">
-          <p data-i="contact_cta_p">Interested in working together? I am always happy to talk about games, tools and new opportunities.</p>
-          <a class="btn btn-primary" href="mailto:dario.mart.lop.03@gmail.com" data-i="contact_cta_action">Send me an email</a>
-        </div>
-      </section>
     </main>
   </div>
 
@@ -100,8 +101,13 @@
   <div id="modal-body" class="win-body"></div>
 </dialog>
 
-<script src="content.js?v=3"></script>
-<script src="projects.js?v=3"></script>
-<script src="main.js?v=3"></script>
+<dialog id="lightbox">
+  <button id="lightbox-close" class="x lightbox-close" type="button" data-lightbox-close aria-label="Close">&times;</button>
+  <img id="lightbox-img" alt="">
+</dialog>
+
+<script src="content.js?v=40"></script>
+<script src="projects.js?v=40"></script>
+<script src="main.js?v=40"></script>
 </body>
 </html>
