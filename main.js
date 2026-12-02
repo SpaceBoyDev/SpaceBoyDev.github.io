@@ -233,6 +233,18 @@ async function downloadCV(e) {
   URL.revokeObjectURL(url);
 }
 
+function initNavPosition() {
+  const nav = $("site-nav");
+  if (!nav) return;
+  const update = () => {
+    const stuck = nav.getBoundingClientRect().top <= 1;
+    nav.classList.toggle("nav--cards", stuck);
+  };
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+}
+
 /* ---------- Start ---------- */
 function renderAll() {
   applyStatic();
@@ -251,3 +263,4 @@ $("lang-btn").addEventListener("click", () => {
 if ($("cv-download")) $("cv-download").addEventListener("click", downloadCV);
 initStarfield();
 renderAll();
+initNavPosition();
